@@ -11,7 +11,7 @@ public class ClassB {
     public static void printMessage() {
 		
         System.out.println("Hello from Class B!");
-        
+        System.out.println("3.2");
     }
     
 }
